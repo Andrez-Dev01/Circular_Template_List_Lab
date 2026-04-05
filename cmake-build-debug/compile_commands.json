@@ -1,0 +1,32 @@
+[
+{
+  "directory": "/home/andrez-dev/Spring Semester 2026/MCSCI-272/CircularTemplatedList-main/cmake-build-debug",
+  "command": "/usr/bin/c++   -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles/CircularTemplatedList.dir/main.cpp.o -c \"/home/andrez-dev/Spring Semester 2026/MCSCI-272/CircularTemplatedList-main/main.cpp\"",
+  "file": "/home/andrez-dev/Spring Semester 2026/MCSCI-272/CircularTemplatedList-main/main.cpp",
+  "output": "CMakeFiles/CircularTemplatedList.dir/main.cpp.o"
+},
+{
+  "directory": "/home/andrez-dev/Spring Semester 2026/MCSCI-272/CircularTemplatedList-main/cmake-build-debug",
+  "command": "/usr/bin/c++   -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles/CircularTemplatedList.dir/Media.cpp.o -c \"/home/andrez-dev/Spring Semester 2026/MCSCI-272/CircularTemplatedList-main/Media.cpp\"",
+  "file": "/home/andrez-dev/Spring Semester 2026/MCSCI-272/CircularTemplatedList-main/Media.cpp",
+  "output": "CMakeFiles/CircularTemplatedList.dir/Media.cpp.o"
+},
+{
+  "directory": "/home/andrez-dev/Spring Semester 2026/MCSCI-272/CircularTemplatedList-main/cmake-build-debug",
+  "command": "/usr/bin/c++   -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles/CircularTemplatedList.dir/Song.cpp.o -c \"/home/andrez-dev/Spring Semester 2026/MCSCI-272/CircularTemplatedList-main/Song.cpp\"",
+  "file": "/home/andrez-dev/Spring Semester 2026/MCSCI-272/CircularTemplatedList-main/Song.cpp",
+  "output": "CMakeFiles/CircularTemplatedList.dir/Song.cpp.o"
+},
+{
+  "directory": "/home/andrez-dev/Spring Semester 2026/MCSCI-272/CircularTemplatedList-main/cmake-build-debug",
+  "command": "/usr/bin/c++   -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles/CircularTemplatedList.dir/Podcast.cpp.o -c \"/home/andrez-dev/Spring Semester 2026/MCSCI-272/CircularTemplatedList-main/Podcast.cpp\"",
+  "file": "/home/andrez-dev/Spring Semester 2026/MCSCI-272/CircularTemplatedList-main/Podcast.cpp",
+  "output": "CMakeFiles/CircularTemplatedList.dir/Podcast.cpp.o"
+},
+{
+  "directory": "/home/andrez-dev/Spring Semester 2026/MCSCI-272/CircularTemplatedList-main/cmake-build-debug",
+  "command": "/usr/bin/c++   -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles/CircularTemplatedList.dir/LinkedList.cpp.o -c \"/home/andrez-dev/Spring Semester 2026/MCSCI-272/CircularTemplatedList-main/LinkedList.cpp\"",
+  "file": "/home/andrez-dev/Spring Semester 2026/MCSCI-272/CircularTemplatedList-main/LinkedList.cpp",
+  "output": "CMakeFiles/CircularTemplatedList.dir/LinkedList.cpp.o"
+}
+]

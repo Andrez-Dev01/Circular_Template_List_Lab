@@ -1,0 +1,3 @@
+/home/andrez-dev/Downloads/CircularTemplatedList-main/build/CMakeFiles/CircularTemplatedList.dir
+/home/andrez-dev/Downloads/CircularTemplatedList-main/build/CMakeFiles/edit_cache.dir
+/home/andrez-dev/Downloads/CircularTemplatedList-main/build/CMakeFiles/rebuild_cache.dir

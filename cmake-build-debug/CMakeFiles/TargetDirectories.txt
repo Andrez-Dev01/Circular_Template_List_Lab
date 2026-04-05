@@ -1,0 +1,3 @@
+/home/andrez-dev/Spring Semester 2026/MCSCI-272/CircularTemplatedList-main/cmake-build-debug/CMakeFiles/CircularTemplatedList.dir
+/home/andrez-dev/Spring Semester 2026/MCSCI-272/CircularTemplatedList-main/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/andrez-dev/Spring Semester 2026/MCSCI-272/CircularTemplatedList-main/cmake-build-debug/CMakeFiles/rebuild_cache.dir
